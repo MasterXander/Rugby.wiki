@@ -1,7 +1,7 @@
 ### Program
 using ArraysAndLists;
 
-Rugby.AddRugbyShit();
+Rugby.AddRugby();
 Rugby.PrintArray();
 
 ### Rugby
@@ -15,42 +15,42 @@ namespace ArraysAndLists
 {
     internal class Rugby
     {
-        private static string[] RugbyShit = new string[5];
+        private static string[] RugbyThing = new string[5];
         public static int counter = 0;
-        public static void AddRugbyShit()
+        public static void AddRugby()
         {
-            RugbyShit[0] = "Xander";
-            RugbyShit[1] = "Lars";
-            RugbyShit[2] = "Casper";
-            RugbyShit[3] = "Lolobob";
-            RugbyShit[4] = "Somebody i use to know";
+            RugbyThing[0] = "Xander";
+            RugbyThing[1] = "Lars";
+            RugbyThing[2] = "Casper";
+            RugbyThing[3] = "Lolobob";
+            RugbyThing[4] = "Somebody i use to know";
             //RugbyShit[5] = "NoNoNoNo";
         }
 
         internal static void PrintArray()
         {
-            foreach (var item in RugbyShit)
+            foreach (var item in RugbyThing)
             {
                 Console.WriteLine(item);
             }
 
-            for (int i = 0; i < RugbyShit.Length; i++)
+            for (int i = 0; i < RugbyThing.Length; i++)
             {
-                Console.WriteLine(RugbyShit[i] + " " + 1);
+                Console.WriteLine(RugbyThing[i] + " " + 1);
             }
 
-            while (counter < RugbyShit.Length)
+            while (counter < RugbyThing.Length)
             {
-                Console.WriteLine(RugbyShit[counter]);
+                Console.WriteLine(RugbyThing[counter]);
                 counter++;
             }
         }
     }
 }
 
+![image](https://user-images.githubusercontent.com/98873446/164205896-1a55b87b-c086-4e85-aade-cca83da53d5f.png)
 
-![image](https://user-images.githubusercontent.com/98873446/164192547-375af073-e82e-4fa4-99af-742c922bd494.png)
+![image](https://user-images.githubusercontent.com/98873446/164205956-4dda49cc-96ab-487c-989b-a74e0dfbaf09.png)
 
-![image](https://user-images.githubusercontent.com/98873446/164192599-5b9536e2-639d-41f8-8f62-9e1dc5c6d15f.png)
 
 
