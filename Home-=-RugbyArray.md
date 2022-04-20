@@ -1,10 +1,10 @@
-###Program
+### Program
 using ArraysAndLists;
 
 Rugby.AddRugbyShit();
 Rugby.PrintArray();
 
-###Rugby
+### Rugby
 using System;
 using System.Collections.Generic;
 using System.Linq;
