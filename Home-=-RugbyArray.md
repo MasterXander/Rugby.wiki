@@ -24,7 +24,7 @@ namespace ArraysAndLists
             RugbyThing[2] = "Casper";
             RugbyThing[3] = "Lolobob";
             RugbyThing[4] = "Somebody i use to know";
-            //RugbyShit[5] = "NoNoNoNo";
+            //RugbyThing[5] = "NoNoNoNo";
         }
 
         internal static void PrintArray()
